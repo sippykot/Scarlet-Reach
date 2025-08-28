@@ -11879,6 +11879,12 @@
 /obj/item/bedsheet/rogue/double_pelt,
 /turf/open/floor/rogue/carpet/lord/center,
 /area/rogue/under/town/basement/keep)
+"dOa" = (
+/obj/effect/decal/cleanable/dirt/cobweb{
+	icon_state = "cobweb2"
+	},
+/turf/open/floor/rogue/cobble,
+/area/rogue/indoors/town)
 "dOd" = (
 /mob/living/simple_animal/hostile/retaliate/rogue/lamia,
 /turf/open/floor/rogue/naturalstone,
@@ -57636,6 +57642,11 @@
 	},
 /turf/open/floor/rogue/grassyel,
 /area/rogue/indoors/cave)
+"seZ" = (
+/obj/structure/ladder,
+/obj/machinery/light/rogue/wallfire/candle/r,
+/turf/open/floor/rogue/wood,
+/area/rogue/indoors/town)
 "sfa" = (
 /obj/structure/roguewindow,
 /turf/open/floor/rogue/ruinedwood/spiral,
@@ -64091,6 +64102,18 @@
 /obj/structure/fermentation_keg/water,
 /turf/open/water/swamp,
 /area/rogue/outdoors/bog)
+"ueS" = (
+/obj/structure/table/wood{
+	icon_state = "tablewood1"
+	},
+/obj/machinery/light/rogue/wallfire/candle/l,
+/obj/item/reagent_containers/glass/bottle/claybottle/beer{
+	pixel_x = -8;
+	pixel_y = 7
+	},
+/obj/item/clothing/mask/cigarette/rollie/nicotine,
+/turf/open/floor/rogue/wood,
+/area/rogue/indoors/town)
 "ueT" = (
 /obj/structure/fluff/railing/border{
 	dir = 5
@@ -367944,7 +367967,7 @@ fha
 bGf
 pLh
 pLh
-jdu
+tSF
 jdu
 phz
 phl
@@ -481397,9 +481420,9 @@ bGf
 bGf
 bGf
 bGf
-fha
-fha
-fha
+phl
+xdi
+pLh
 bGf
 bGf
 bGf
@@ -481848,11 +481871,11 @@ bGf
 bGf
 bGf
 bGf
-fha
-fha
-fha
-fha
-fha
+cDX
+lKo
+jdu
+lKo
+cDX
 bGf
 bGf
 bGf
@@ -482299,13 +482322,13 @@ bGf
 bGf
 bGf
 bGf
-fha
-fha
-fha
-fha
-fha
-fha
-fha
+phl
+gyu
+jew
+gGT
+ueS
+gyu
+phl
 bGf
 bGf
 bGf
@@ -482751,13 +482774,13 @@ bGf
 bGf
 bGf
 bGf
-fha
-fha
-fha
-fha
-fha
-fha
-fha
+xdi
+dOa
+jew
+jew
+jew
+jdu
+xdi
 bGf
 bGf
 bGf
@@ -483203,13 +483226,13 @@ bGf
 bGf
 bGf
 bGf
-fha
-fha
-fha
-fha
-fha
-fha
-fha
+phl
+gyu
+seZ
+jew
+jew
+gyu
+phl
 bGf
 bGf
 bGf
@@ -483656,11 +483679,11 @@ bGf
 bGf
 bGf
 bGf
-fha
-fha
-fha
-fha
-fha
+cDX
+lKo
+jdu
+lKo
+cDX
 bGf
 bGf
 bGf
@@ -484109,9 +484132,9 @@ bGf
 bGf
 bGf
 bGf
-fha
-fha
-fha
+phl
+xdi
+phl
 bGf
 bGf
 bGf
